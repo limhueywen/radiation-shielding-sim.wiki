@@ -10,18 +10,15 @@ Welcome to the comprehensive documentation for the Monte Carlo Radiation Shieldi
 - [Basic Usage](Basic-Usage)
 
 ### Physics & Theory
-- [Physics Model Details](Physics-Model)
-- [Klein-Nishina Scattering](Klein-Nishina)
-- [Cross-Section Data](Cross-Sections)
+- [Physics Overview](Physics-Overview)
+- [Klein–Nishina Scattering](Klein-Nishina)
 
 ### Advanced Topics
 - [Using NIST Data](Using-NIST-Data)
 - [Custom Materials](Custom-Materials)
-- [Parallel Processing](Parallel-Processing)
 - [Validation & Benchmarking](Validation)
 
 ### Reference
-- [API Documentation](API-Reference)
 - [Configuration Options](Configuration)
 - [Code Examples](Examples)
 - [Troubleshooting](Troubleshooting)
