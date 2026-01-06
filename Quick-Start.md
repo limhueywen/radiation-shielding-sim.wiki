@@ -96,3 +96,23 @@ Result: ~10% transmission (good shielding)
 ```
 
 ### Scenario D: Concrete vs Lead
+```
+Material: Concrete 
+Energy: 662 keV 
+Thickness: 5.0 cm 
+Result: ~40–50% transmission (weaker shielding compared to lead)
+```
+
+**Comparison:**
+- Lead at 5.0 cm → ~10% transmission (strong shielding).
+- Concrete at 5.0 cm → ~40–50% transmission (weaker shielding).
+- Conclusion: Concrete requires much greater thickness to achieve the same attenuation as lead.
+
+---
+
+## Step 6: Advanced Features
+
+### Energy Sweep Mode
+```bash
+# Example: sweep energies from 100 keV to 2000 keV
+python -c "from analysis import energy_sweep; energy_sweep(material='lead', energies=[100,200,400,662,1000,2000])"
